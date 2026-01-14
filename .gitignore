@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv/
+weather_data.csv
+weather_dashboard.png weather_summary.png
+*.pdf
+*.txt
